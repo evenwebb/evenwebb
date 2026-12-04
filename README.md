@@ -8,13 +8,13 @@
 </div>
 
 ## Quick Stats
-⭐ 22 stars · 28 repos · 3 contributions this week · Updated Dec 4, 2026, 07:36 AM
+⭐ 22 stars · 28 repos · 8 contributions this week · Updated Dec 4, 2026, 08:29 PM
 
 ---
 ## Recent Commits
-- [ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant/commit/8e897cf25d1526e90e587f0dceeb51b86b671d83): Add Order Centre branding and Marketplace details · 21h ago
-- [ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant/commit/4137e13fed0da0a45cd08c90d1ae2eefa6e380cd): Expand Order Centre sensors and improve finance fallback · 21h ago
-- [aliexpress-listing-scraper](https://github.com/evenwebb/aliexpress-listing-scraper/commit/51ff69d076a199a7a51a9c2a928be106fac749cb): Initial commit. · 6d ago
+- [ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant/commit/8e897cf25d1526e90e587f0dceeb51b86b671d83): Add Order Centre branding and Marketplace details · 1d ago
+- [ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant/commit/4137e13fed0da0a45cd08c90d1ae2eefa6e380cd): Expand Order Centre sensors and improve finance fallback · 1d ago
+- [aliexpress-listing-scraper](https://github.com/evenwebb/aliexpress-listing-scraper/commit/51ff69d076a199a7a51a9c2a928be106fac749cb): Initial commit. · 1w ago
 - [arc-timeline-to-reitti](https://github.com/evenwebb/arc-timeline-to-reitti/commit/434114e8f862a49da3faec9171bdbc40d2440566): Update install wording for the public repository · 3w ago
 - [arc-timeline-to-reitti](https://github.com/evenwebb/arc-timeline-to-reitti/commit/2c2e5df2ce907fd1704083ca160c83105dafc8c3): Accept flexible input layouts and switch to GPLv3 · 3w ago
 - [arc-timeline-to-reitti](https://github.com/evenwebb/arc-timeline-to-reitti/commit/00e256c9afaa141e4b62926a3bdf804a5640031b): Stop retrying authentication failures · 3w ago
