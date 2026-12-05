@@ -8,12 +8,12 @@
 </div>
 
 ## Quick Stats
-⭐ 22 stars · 28 repos · 10 contributions this week · Updated Dec 5, 2026, 06:46 AM
+⭐ 22 stars · 28 repos · 10 contributions this week · Updated Dec 5, 2026, 08:03 PM
 
 ---
 ## Recent Commits
-- [ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant/commit/8e897cf25d1526e90e587f0dceeb51b86b671d83): Add Order Centre branding and Marketplace details · 1d ago
-- [ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant/commit/4137e13fed0da0a45cd08c90d1ae2eefa6e380cd): Expand Order Centre sensors and improve finance fallback · 1d ago
+- [ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant/commit/8e897cf25d1526e90e587f0dceeb51b86b671d83): Add Order Centre branding and Marketplace details · 2d ago
+- [ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant/commit/4137e13fed0da0a45cd08c90d1ae2eefa6e380cd): Expand Order Centre sensors and improve finance fallback · 2d ago
 - [aliexpress-listing-scraper](https://github.com/evenwebb/aliexpress-listing-scraper/commit/51ff69d076a199a7a51a9c2a928be106fac749cb): Initial commit. · 1w ago
 - [arc-timeline-to-reitti](https://github.com/evenwebb/arc-timeline-to-reitti/commit/434114e8f862a49da3faec9171bdbc40d2440566): Update install wording for the public repository · 3w ago
 - [arc-timeline-to-reitti](https://github.com/evenwebb/arc-timeline-to-reitti/commit/2c2e5df2ce907fd1704083ca160c83105dafc8c3): Accept flexible input layouts and switch to GPLv3 · 3w ago
@@ -34,6 +34,7 @@
 
 ---
 ## Recent Activity
+- Starred [seeARMS/keystone](https://github.com/seeARMS/keystone)
 - Pushed to [evenwebb/ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant)
 - Starred [russellmcg/flight-board](https://github.com/russellmcg/flight-board)
 - Released [evenwebb/ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant)
@@ -41,7 +42,6 @@
 - Pushed to [evenwebb/OctoCal](https://github.com/evenwebb/OctoCal)
 - Pushed to [evenwebb/tesla-owners-club-uk-events-calendar](https://github.com/evenwebb/tesla-owners-club-uk-events-calendar)
 - Pushed to [evenwebb/arc-timeline-to-reitti](https://github.com/evenwebb/arc-timeline-to-reitti)
-- Starred [MaxGramser/homeassistant_espscreen](https://github.com/MaxGramser/homeassistant_espscreen)
 
 ---
 # 📊 GitHub Stats
