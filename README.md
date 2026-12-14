@@ -8,20 +8,20 @@
 </div>
 
 ## Quick Stats
-⭐ 23 stars · 28 repos · 2 contributions this week · Updated Dec 13, 2026, 12:24 PM
+⭐ 23 stars · 28 repos · 3 contributions this week · Updated Dec 14, 2026, 07:28 AM
 
 ---
 ## Recent Commits
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/cdd2dc71b115fa50ddcc2bf45676b8f59850643d): Stage verified Radarr language replacements · 2d ago
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/6ad1935b14a51f25ca067363c199f1bc48dd51b3): Quarantine non-English Sonarr episodes before verified repla… · 2d ago
+- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/ac4d172fb5b977fc7534e6dadc3b778f416ea366): Restore Language Guard script mapping headers · 14h ago
+- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/b4f9459634b63badf9cbc803f395db49765928d8): Retry untagged Language Guard replacements · 14h ago
+- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/8caa3eb0475e405186018127bf205c7864e8228f): Summarize unknown audio in Language Guard logs · 14h ago
+- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/921d6ab612be78d877aa406a0deb83194345d79e): Resume pending Sonarr language replacements · 15h ago
+- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/9e563690d1fb6ccd4745a356a640f955233a4dcd): Keep Radarr files until verified replacement · 15h ago
 - [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/f9971a3094f27b9ad2b566c265378baa56dac8f7): Fill historical giveaway gaps and clarify offer types · 1w ago
 - [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/c6f30ebced0b629079223e74fe54adb7edd7cfe7): Reduce archive payload and streamline site deployments · 1w ago
 - [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/89bd38db96663bac92a33aa9f0494dc2185ab005): Backfill verified giveaways and handle promotion timestamps … · 1w ago
 - [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/69a6c9387c1a6106abbe075071a947ffe898511a): Highlight holiday giveaways and correct daily offer history · 1w ago
 - [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/12740c6b64229bbef9ecab632eb48bc6819ae21b): Recover from temporary Epic catalog API failures · 1w ago
-- [ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant/commit/8e897cf25d1526e90e587f0dceeb51b86b671d83): Add Order Centre branding and Marketplace details · 1w ago
-- [ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant/commit/4137e13fed0da0a45cd08c90d1ae2eefa6e380cd): Expand Order Centre sensors and improve finance fallback · 1w ago
-- [aliexpress-listing-scraper](https://github.com/evenwebb/aliexpress-listing-scraper/commit/51ff69d076a199a7a51a9c2a928be106fac749cb): Initial commit. · 2w ago
 
 ---
 ## Recently Updated Repos
