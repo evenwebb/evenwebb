@@ -8,20 +8,20 @@
 </div>
 
 ## Quick Stats
-⭐ 23 stars · 28 repos · 15 contributions this week · Updated Dec 16, 2026, 04:51 PM
+⭐ 23 stars · 28 repos · 20 contributions this week · Updated Dec 16, 2026, 11:51 PM
 
 ---
 ## Recent Commits
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/3835df9ee25d3b0aa7bb01ffd067d684171d3e44): Verify Radarr release identity before staging · 1d ago
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/d4a995992990d2bb69d339fbee7142106bf1e517): Harden Radarr Language Guard backfill and audio verification · 1d ago
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/08b63202a43623aaa5f63a286c247141142dfc87): Cache original movie language lookups in Radarr Language Gua… · 1d ago
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/bb00948bd4ce680890c717b0e49ae76591345f2b): Bring Radarr Language Guard safeguards into parity · 1d ago
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/7409abf385b9473eb0d96ddb70d17a19fc616705): Protect Sonarr replacements and track failure recovery · 1d ago
-- [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/f9971a3094f27b9ad2b566c265378baa56dac8f7): Fill historical giveaway gaps and clarify offer types · 1w ago
-- [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/c6f30ebced0b629079223e74fe54adb7edd7cfe7): Reduce archive payload and streamline site deployments · 1w ago
-- [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/89bd38db96663bac92a33aa9f0494dc2185ab005): Backfill verified giveaways and handle promotion timestamps … · 1w ago
-- [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/69a6c9387c1a6106abbe075071a947ffe898511a): Highlight holiday giveaways and correct daily offer history · 1w ago
-- [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/12740c6b64229bbef9ecab632eb48bc6819ae21b): Recover from temporary Epic catalog API failures · 1w ago
+- [wtw-cinemas](https://github.com/evenwebb/wtw-cinemas/commit/013eb73f4b3ddea4fa1f7569c2c88bbd9b901982): Standardise Python formatting and repository checks · 1h ago
+- [cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator/commit/e8d81d7e3c7b10595fccd17a2fe258d0861585ad): Standardize Python formatting and enforce lint checks · 1h ago
+- [tesla-owners-club-uk-events-calendar](https://github.com/evenwebb/tesla-owners-club-uk-events-calendar/commit/2e14d49e04b2a799ef46258c1af9df75c2a9783a): Standardise Python formatting and lint checks · 1h ago
+- [stmewan-parish-council-calendar](https://github.com/evenwebb/stmewan-parish-council-calendar/commit/f71947d4dd80161433df84a5d105fa74b16c3e12): Standardise project layout and Python formatting · 1h ago
+- [merlin-cinemas](https://github.com/evenwebb/merlin-cinemas/commit/41fb91fc1584cb34d3c8101c323a757a988822e1): Standardise Python formatting and lint checks · 1h ago
+- [cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator/commit/089ef7c247266eb31ed9c0437d89858b33847a3c): Correct package author and license metadata · 1h ago
+- [tesla-owners-club-uk-events-calendar](https://github.com/evenwebb/tesla-owners-club-uk-events-calendar/commit/44854027909f1be8c15c84d702a22532cc9abfed): Separate scraper state from published calendar files · 1h ago
+- [wtw-cinemas](https://github.com/evenwebb/wtw-cinemas/commit/917f489b7cbc78fbb59ea76e8f12adc4c5992bb4): Organise scraper state and repository documentation · 1h ago
+- [merlin-cinemas](https://github.com/evenwebb/merlin-cinemas/commit/4e995f1862a9a5dda3da6d9d6e10ede6ca36e1f2): Organise scraper state and runtime logs · 1h ago
+- [cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator/commit/e3ba8bfe744db5bc9811c24131646a11c2863634): Organize waste calendar validation and document repository l… · 1h ago
 
 ---
 ## Recently Updated Repos
@@ -34,14 +34,14 @@
 
 ---
 ## Recent Activity
+- Pushed to [evenwebb/cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator)
+- Pushed to [evenwebb/penrice-calendar-scraper](https://github.com/evenwebb/penrice-calendar-scraper)
+- Pushed to [evenwebb/stmewan-parish-council-calendar](https://github.com/evenwebb/stmewan-parish-council-calendar)
+- Starred [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card)
+- Starred [martinargalas/glass-cards](https://github.com/martinargalas/glass-cards)
 - Starred [distinctperspective/neos-home-assistant-dashboard-kit](https://github.com/distinctperspective/neos-home-assistant-dashboard-kit)
 - Pushed to [evenwebb/unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts)
 - Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
-- Starred [Ipmake/NevuForPlex](https://github.com/Ipmake/NevuForPlex)
-- Pushed to [evenwebb/epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper)
-- Starred [nodinosaur/ha_tv_dashboard_wiki](https://github.com/nodinosaur/ha_tv_dashboard_wiki)
-- Starred [rogro82/PiPup](https://github.com/rogro82/PiPup)
-- Starred [seeARMS/keystone](https://github.com/seeARMS/keystone)
 
 ---
 # 📊 GitHub Stats
