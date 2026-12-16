@@ -8,15 +8,15 @@
 </div>
 
 ## Quick Stats
-⭐ 23 stars · 28 repos · 12 contributions this week · Updated Dec 15, 2026, 09:45 AM
+⭐ 23 stars · 28 repos · 13 contributions this week · Updated Dec 16, 2026, 05:42 AM
 
 ---
 ## Recent Commits
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/3835df9ee25d3b0aa7bb01ffd067d684171d3e44): Verify Radarr release identity before staging · 9h ago
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/d4a995992990d2bb69d339fbee7142106bf1e517): Harden Radarr Language Guard backfill and audio verification · 12h ago
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/08b63202a43623aaa5f63a286c247141142dfc87): Cache original movie language lookups in Radarr Language Gua… · 15h ago
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/bb00948bd4ce680890c717b0e49ae76591345f2b): Bring Radarr Language Guard safeguards into parity · 15h ago
-- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/7409abf385b9473eb0d96ddb70d17a19fc616705): Protect Sonarr replacements and track failure recovery · 15h ago
+- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/3835df9ee25d3b0aa7bb01ffd067d684171d3e44): Verify Radarr release identity before staging · 1d ago
+- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/d4a995992990d2bb69d339fbee7142106bf1e517): Harden Radarr Language Guard backfill and audio verification · 1d ago
+- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/08b63202a43623aaa5f63a286c247141142dfc87): Cache original movie language lookups in Radarr Language Gua… · 1d ago
+- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/bb00948bd4ce680890c717b0e49ae76591345f2b): Bring Radarr Language Guard safeguards into parity · 1d ago
+- [unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts/commit/7409abf385b9473eb0d96ddb70d17a19fc616705): Protect Sonarr replacements and track failure recovery · 1d ago
 - [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/f9971a3094f27b9ad2b566c265378baa56dac8f7): Fill historical giveaway gaps and clarify offer types · 1w ago
 - [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/c6f30ebced0b629079223e74fe54adb7edd7cfe7): Reduce archive payload and streamline site deployments · 1w ago
 - [epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper/commit/89bd38db96663bac92a33aa9f0494dc2185ab005): Backfill verified giveaways and handle promotion timestamps … · 1w ago
@@ -34,6 +34,7 @@
 
 ---
 ## Recent Activity
+- Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
 - Pushed to [evenwebb/unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts)
 - Starred [Ipmake/NevuForPlex](https://github.com/Ipmake/NevuForPlex)
 - Pushed to [evenwebb/epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper)
@@ -41,7 +42,6 @@
 - Starred [rogro82/PiPup](https://github.com/rogro82/PiPup)
 - Starred [seeARMS/keystone](https://github.com/seeARMS/keystone)
 - Pushed to [evenwebb/ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant)
-- Starred [russellmcg/flight-board](https://github.com/russellmcg/flight-board)
 
 ---
 # 📊 GitHub Stats
