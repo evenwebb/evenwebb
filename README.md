@@ -8,20 +8,20 @@
 </div>
 
 ## Quick Stats
-⭐ 23 stars · 28 repos · 25 contributions this week · Updated Dec 21, 2026, 02:36 PM
+⭐ 23 stars · 28 repos · 18 contributions this week · Updated Dec 22, 2026, 12:11 AM
 
 ---
 ## Recent Commits
-- [wtw-cinemas](https://github.com/evenwebb/wtw-cinemas/commit/013eb73f4b3ddea4fa1f7569c2c88bbd9b901982): Standardise Python formatting and repository checks · 4d ago
-- [cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator/commit/e8d81d7e3c7b10595fccd17a2fe258d0861585ad): Standardize Python formatting and enforce lint checks · 4d ago
-- [tesla-owners-club-uk-events-calendar](https://github.com/evenwebb/tesla-owners-club-uk-events-calendar/commit/2e14d49e04b2a799ef46258c1af9df75c2a9783a): Standardise Python formatting and lint checks · 4d ago
-- [stmewan-parish-council-calendar](https://github.com/evenwebb/stmewan-parish-council-calendar/commit/f71947d4dd80161433df84a5d105fa74b16c3e12): Standardise project layout and Python formatting · 4d ago
-- [merlin-cinemas](https://github.com/evenwebb/merlin-cinemas/commit/41fb91fc1584cb34d3c8101c323a757a988822e1): Standardise Python formatting and lint checks · 4d ago
-- [cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator/commit/089ef7c247266eb31ed9c0437d89858b33847a3c): Correct package author and license metadata · 4d ago
-- [tesla-owners-club-uk-events-calendar](https://github.com/evenwebb/tesla-owners-club-uk-events-calendar/commit/44854027909f1be8c15c84d702a22532cc9abfed): Separate scraper state from published calendar files · 4d ago
-- [wtw-cinemas](https://github.com/evenwebb/wtw-cinemas/commit/917f489b7cbc78fbb59ea76e8f12adc4c5992bb4): Organise scraper state and repository documentation · 4d ago
-- [merlin-cinemas](https://github.com/evenwebb/merlin-cinemas/commit/4e995f1862a9a5dda3da6d9d6e10ede6ca36e1f2): Organise scraper state and runtime logs · 4d ago
-- [cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator/commit/e3ba8bfe744db5bc9811c24131646a11c2863634): Organize waste calendar validation and document repository l… · 4d ago
+- [wtw-cinemas](https://github.com/evenwebb/wtw-cinemas/commit/013eb73f4b3ddea4fa1f7569c2c88bbd9b901982): Standardise Python formatting and repository checks · 5d ago
+- [cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator/commit/e8d81d7e3c7b10595fccd17a2fe258d0861585ad): Standardize Python formatting and enforce lint checks · 5d ago
+- [tesla-owners-club-uk-events-calendar](https://github.com/evenwebb/tesla-owners-club-uk-events-calendar/commit/2e14d49e04b2a799ef46258c1af9df75c2a9783a): Standardise Python formatting and lint checks · 5d ago
+- [stmewan-parish-council-calendar](https://github.com/evenwebb/stmewan-parish-council-calendar/commit/f71947d4dd80161433df84a5d105fa74b16c3e12): Standardise project layout and Python formatting · 5d ago
+- [merlin-cinemas](https://github.com/evenwebb/merlin-cinemas/commit/41fb91fc1584cb34d3c8101c323a757a988822e1): Standardise Python formatting and lint checks · 5d ago
+- [cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator/commit/089ef7c247266eb31ed9c0437d89858b33847a3c): Correct package author and license metadata · 5d ago
+- [tesla-owners-club-uk-events-calendar](https://github.com/evenwebb/tesla-owners-club-uk-events-calendar/commit/44854027909f1be8c15c84d702a22532cc9abfed): Separate scraper state from published calendar files · 5d ago
+- [wtw-cinemas](https://github.com/evenwebb/wtw-cinemas/commit/917f489b7cbc78fbb59ea76e8f12adc4c5992bb4): Organise scraper state and repository documentation · 5d ago
+- [merlin-cinemas](https://github.com/evenwebb/merlin-cinemas/commit/4e995f1862a9a5dda3da6d9d6e10ede6ca36e1f2): Organise scraper state and runtime logs · 5d ago
+- [cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator/commit/e3ba8bfe744db5bc9811c24131646a11c2863634): Organize waste calendar validation and document repository l… · 5d ago
 
 ---
 ## Recently Updated Repos
