@@ -8,7 +8,7 @@
 </div>
 
 ## Quick Stats
-⭐ 23 stars · 28 repos · 0 contributions this week · Updated Dec 27, 2026, 11:18 AM
+⭐ 23 stars · 27 repos · 0 contributions this week · Updated Dec 27, 2026, 12:51 PM
 
 ---
 ## Recent Commits
@@ -34,14 +34,14 @@
 
 ---
 ## Recent Activity
+- Opened PR in [evenwebb/epic-free-games-notifier](https://github.com/evenwebb/epic-free-games-notifier)
+- Opened PR in [evenwebb/patreon-video-scraper](https://github.com/evenwebb/patreon-video-scraper)
+- Opened PR in [evenwebb/patreon-notifier](https://github.com/evenwebb/patreon-notifier)
+- Opened PR in [evenwebb/youtube-channel-link-scraper](https://github.com/evenwebb/youtube-channel-link-scraper)
 - Starred [openbot-hub/openbot](https://github.com/openbot-hub/openbot)
 - Starred [cowrie/cowrie](https://github.com/cowrie/cowrie)
 - Pushed to [evenwebb/wtw-cinemas](https://github.com/evenwebb/wtw-cinemas)
 - Pushed to [evenwebb/penrice-calendar-scraper](https://github.com/evenwebb/penrice-calendar-scraper)
-- Pushed to [evenwebb/shlott-ics-feed](https://github.com/evenwebb/shlott-ics-feed)
-- Pushed to [evenwebb/cornwall-waste-collection-calendar-generator](https://github.com/evenwebb/cornwall-waste-collection-calendar-generator)
-- Pushed to [evenwebb/tesla-owners-club-uk-events-calendar](https://github.com/evenwebb/tesla-owners-club-uk-events-calendar)
-- Pushed to [evenwebb/merlin-cinemas](https://github.com/evenwebb/merlin-cinemas)
 
 ---
 # 📊 GitHub Stats
