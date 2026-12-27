@@ -8,7 +8,7 @@
 </div>
 
 ## Quick Stats
-⭐ 23 stars · 27 repos · 0 contributions this week · Updated Dec 27, 2026, 12:51 PM
+⭐ 23 stars · 27 repos · 5 contributions this week · Updated Dec 27, 2026, 09:58 PM
 
 ---
 ## Recent Commits
@@ -25,7 +25,7 @@
 
 ---
 ## Recently Updated Repos
-- **[epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper)** — A complete system for tracking Epic Games Store free games s… · ⭐ 7 · HTML
+- **[epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper)** — A complete system for tracking Epic Games Store free games s… · ⭐ 7 · Python
 - **[ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant)** — Home Assistant integration for eBay Order Centre. Monitor or… · ⭐ 0 · Python
 - **[aliexpress-listing-scraper](https://github.com/evenwebb/aliexpress-listing-scraper)** — Save an AliExpress item page to a folder: title, price, spec… · ⭐ 0 · Python
 - **[patreon-video-scraper](https://github.com/evenwebb/patreon-video-scraper)** — A Python tool to scrape Patreon posts and extract video URLs… · ⭐ 2 · Python
@@ -34,14 +34,14 @@
 
 ---
 ## Recent Activity
+- Pushed to [evenwebb/SubSleuth](https://github.com/evenwebb/SubSleuth)
+- Pushed to [evenwebb/penrice-calendar-scraper](https://github.com/evenwebb/penrice-calendar-scraper)
+- Pushed to [evenwebb/MacUpdater-Profiles](https://github.com/evenwebb/MacUpdater-Profiles)
+- Pushed to [evenwebb/epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper)
+- Pushed to [evenwebb/wtw-cinemas](https://github.com/evenwebb/wtw-cinemas)
 - Opened PR in [evenwebb/epic-free-games-notifier](https://github.com/evenwebb/epic-free-games-notifier)
 - Opened PR in [evenwebb/patreon-video-scraper](https://github.com/evenwebb/patreon-video-scraper)
 - Opened PR in [evenwebb/patreon-notifier](https://github.com/evenwebb/patreon-notifier)
-- Opened PR in [evenwebb/youtube-channel-link-scraper](https://github.com/evenwebb/youtube-channel-link-scraper)
-- Starred [openbot-hub/openbot](https://github.com/openbot-hub/openbot)
-- Starred [cowrie/cowrie](https://github.com/cowrie/cowrie)
-- Pushed to [evenwebb/wtw-cinemas](https://github.com/evenwebb/wtw-cinemas)
-- Pushed to [evenwebb/penrice-calendar-scraper](https://github.com/evenwebb/penrice-calendar-scraper)
 
 ---
 # 📊 GitHub Stats
