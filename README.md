@@ -8,7 +8,7 @@
 </div>
 
 ## Quick Stats
-⭐ 23 stars · 27 repos · 6 contributions this week · Updated Dec 28, 2026, 05:23 AM
+⭐ 23 stars · 27 repos · 9 contributions this week · Updated Dec 28, 2026, 03:53 PM
 
 ---
 ## Recent Commits
@@ -34,14 +34,14 @@
 
 ---
 ## Recent Activity
+- Pushed to [evenwebb/shlott-ics-feed](https://github.com/evenwebb/shlott-ics-feed)
+- Pushed to [evenwebb/wtw-cinemas](https://github.com/evenwebb/wtw-cinemas)
+- Pushed to [evenwebb/ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant)
 - Pushed to [evenwebb/epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper)
 - Pushed to [evenwebb/SubSleuth](https://github.com/evenwebb/SubSleuth)
 - Pushed to [evenwebb/penrice-calendar-scraper](https://github.com/evenwebb/penrice-calendar-scraper)
 - Pushed to [evenwebb/MacUpdater-Profiles](https://github.com/evenwebb/MacUpdater-Profiles)
-- Pushed to [evenwebb/wtw-cinemas](https://github.com/evenwebb/wtw-cinemas)
 - Opened PR in [evenwebb/epic-free-games-notifier](https://github.com/evenwebb/epic-free-games-notifier)
-- Opened PR in [evenwebb/patreon-video-scraper](https://github.com/evenwebb/patreon-video-scraper)
-- Opened PR in [evenwebb/patreon-notifier](https://github.com/evenwebb/patreon-notifier)
 
 ---
 # 📊 GitHub Stats
