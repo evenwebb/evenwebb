@@ -8,7 +8,7 @@
 </div>
 
 ## Quick Stats
-⭐ 23 stars · 27 repos · 9 contributions this week · Updated Dec 28, 2026, 03:53 PM
+⭐ 23 stars · 27 repos · 16 contributions this week · Updated Dec 29, 2026, 01:35 AM
 
 ---
 ## Recent Commits
@@ -34,14 +34,14 @@
 
 ---
 ## Recent Activity
+- Pushed to [evenwebb/epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper)
+- Pushed to [evenwebb/unraid-user-scripts](https://github.com/evenwebb/unraid-user-scripts)
+- Pushed to [evenwebb/stmewan-parish-council-calendar](https://github.com/evenwebb/stmewan-parish-council-calendar)
+- Pushed to [evenwebb/github-actions-usage-tracker](https://github.com/evenwebb/github-actions-usage-tracker)
+- Pushed to [evenwebb/merlin-cinemas](https://github.com/evenwebb/merlin-cinemas)
 - Pushed to [evenwebb/shlott-ics-feed](https://github.com/evenwebb/shlott-ics-feed)
 - Pushed to [evenwebb/wtw-cinemas](https://github.com/evenwebb/wtw-cinemas)
 - Pushed to [evenwebb/ebay-order-centre-home-assistant](https://github.com/evenwebb/ebay-order-centre-home-assistant)
-- Pushed to [evenwebb/epic-free-games-scraper](https://github.com/evenwebb/epic-free-games-scraper)
-- Pushed to [evenwebb/SubSleuth](https://github.com/evenwebb/SubSleuth)
-- Pushed to [evenwebb/penrice-calendar-scraper](https://github.com/evenwebb/penrice-calendar-scraper)
-- Pushed to [evenwebb/MacUpdater-Profiles](https://github.com/evenwebb/MacUpdater-Profiles)
-- Opened PR in [evenwebb/epic-free-games-notifier](https://github.com/evenwebb/epic-free-games-notifier)
 
 ---
 # 📊 GitHub Stats
